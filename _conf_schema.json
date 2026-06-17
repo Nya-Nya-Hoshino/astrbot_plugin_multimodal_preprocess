@@ -1,0 +1,27 @@
+{
+    "enabled": {
+        "description": "启用图片拦截与前置转译",
+        "type": "bool",
+        "default": true
+    },
+    "multimodal_provider_id": {
+        "description": "用于图片转述的多模态 LLM Provider ID（需在 AstrBot 中预先配置支持 vision 的模型）",
+        "type": "string",
+        "default": ""
+    },
+    "description_template": {
+        "description": "图片描述注入模板。{index}=序号 {description}=API返回的描述文本",
+        "type": "string",
+        "default": "[用户发送了图片]\n图片{index}内容描述：{description}"
+    },
+    "fail_strategy": {
+        "description": "多模态 API 调用失败时的降级策略: skip(跳过图片仅用文字) / notify(提示用户无法识别图片)",
+        "type": "string",
+        "default": "notify"
+    },
+    "debug_mode": {
+        "description": "调试模式：输出拦截、转述、注入的详细过程",
+        "type": "bool",
+        "default": false
+    }
+}

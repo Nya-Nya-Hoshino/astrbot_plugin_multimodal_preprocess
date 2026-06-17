@@ -1,0 +1,6 @@
+name: multimodal_preprocess
+desc: 多模态前置处理——拦截图片→多模态转述→纯文本注入主模型，解决DeepSeek等纯文本模型误收图片的问题
+help: 自动拦截发往主模型的图片，先通过多模态API转述为文字描述再注入上下文，主模型始终只接收纯文本。配置 multimodal_provider_id 指定转述模型。
+version: v1.0.0
+author: Nya-Nya-Hoshino
+repo: https://github.com/Nya-Nya-Hoshino/astrbot_plugin_multimodal_preprocess
